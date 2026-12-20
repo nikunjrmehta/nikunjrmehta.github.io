@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src https://formspree.io; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Nikunj Mehta</title>
+<meta name="claude:search" content="Personal academic website of a neuroscience postdoctoral researcher. One scrolling page with Home, Research, Publications, Talks and policy, Beyond the bench, CV and Contact sections, including a contact form. Quiet light and dark themes with an animated synaptic vesicle fusion diagram in the header. Resembles a minimal academic homepage or lab-member profile.">
+<meta name="description" content="Nikunj Mehta, PhD. Neuroscience postdoctoral researcher at UW-Madison studying synaptotagmin and synaptic vesicle fusion with super-resolution imaging.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#home">Nikunj Mehta</a>
+    <nav aria-label="Sections">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#talks">Talks and policy</a></li>
+        <li><a href="#industry">Beyond the bench</a></li>
+        <li><a href="#cv">CV</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="wrap">
+    <div>
+      <span class="label">Neuroscience · UW-Madison</span>
+      <h1>Nikunj Mehta, PhD</h1>
+      <p class="lede">I study how calcium sensors on synaptic vesicles trigger neurotransmitter release, using super-resolution imaging in cultured hippocampal neurons.</p>
+      <p class="meta">Postdoctoral researcher, Chapman Lab, Department of Neuroscience and HHMI, University of Wisconsin-Madison.</p>
+      <div class="doors">
+        <a class="door" href="#research"><span class="label">For faculty committees</span><strong>Research and training</strong><span class="d">Questions, methods, and where the work is going.</span></a>
+        <a class="door" href="#industry"><span class="label">For industry</span><strong>Beyond the bench</strong><span class="d">Business training, venture evaluation, synthetic biology.</span></a>
+      </div>
+    </div>
+    <figure class="stage">
+      <canvas id="synapse" role="img" aria-label="Animated diagram of synaptic vesicles near a presynaptic membrane. Clicking triggers a calcium signal and one vesicle fuses with the membrane and releases neurotransmitter."></canvas>
+      <figcaption class="cap">Click to trigger Ca<sup>2+</sup> entry</figcaption>
+      <div class="sb"><i></i>~50 nm</div>
+      <div class="sb2">presynaptic terminal, schematic</div>
+    </figure>
+  </div>
+</section>
+
+<section class="block" id="research">
+  <div class="wrap">
+    <span class="label">Research</span>
+    <h2>How a calcium signal becomes a fusion event</h2>
+    <div class="cols">
+      <div>
+        <p>Neurons release neurotransmitter when synaptic vesicles fuse with the plasma membrane within a fraction of a millisecond of calcium entry. Synaptotagmin 1 and synaptotagmin 7 are two of the calcium sensors involved, and they differ in speed, calcium affinity, and the kind of release they support. My work asks where these sensors sit relative to vesicles and fusion sites, and how that arrangement shapes release.</p>
+        <p>To resolve that arrangement, I combine confocal imaging, STED super-resolution microscopy, and MINFLUX nanoscopy in dissociated rat hippocampal neuron cultures. The aim is to move from "the protein is at the synapse" to "the protein is this far from this vesicle, in this state."</p>
+        <p>The same questions bear on neurological disease, where small changes in release machinery can alter synaptic function. I am also interested in calcium and voltage imaging, and in genomics and proteomics of neurodegeneration, as ways to connect nanoscale mechanisms to circuits.</p>
+      </div>
+      <aside class="res" aria-label="Resolution comparison">
+        <h3>Why the imaging method matters</h3>
+        <div class="row"><span>Confocal</span><span class="bar"><b class="w100"></b></span><span class="v">~250 nm</span></div>
+        <div class="row"><span>STED</span><span class="bar"><b class="w20"></b></span><span class="v">~50 nm</span></div>
+        <div class="row"><span>MINFLUX</span><span class="bar"><b class="w1"></b></span><span class="v">~2 nm</span></div>
+        <p class="note">Approximate lateral resolution, drawn to one linear scale. A synaptic vesicle is about 40 nm across, so only the last two methods can place a protein relative to a single vesicle.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="publications">
+  <div class="wrap">
+    <span class="label">Publications</span>
+    <h2>Papers and preprints</h2>
+    <div class="pubs">
+      <span class="tag">Placeholder</span>
+      <p>This section will list papers and preprints, newest first, with links to the article, PDF, and data. Entries can be pulled automatically from ORCID or Crossref so the list never goes stale.</p>
+      <p>Until then, the full list lives on Google Scholar.</p>
+      <div class="btns"><a class="btn" href="https://scholar.google.co.in/citations?user=HNjFNqgAAAAJ">Google Scholar profile</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="talks">
+  <div class="wrap">
+    <span class="label">Talks and policy</span>
+    <h2>Sharing the science beyond the lab</h2>
+    <ul class="items">
+      <li><span class="k">Policy</span><div><h3>Briefing at the Wisconsin State Capitol</h3><p>Invited to brief legislators and state senators on ongoing research and where the scientific community is heading.</p></div></li>
+      <li><span class="k">Invited talk</span><div><h3>Indian Institute of Science, Bangalore</h3><p>Seminar given at the invitation of Deepak Nair.</p></div></li>
+      <li><span class="k">Service</span><div><h3>Catalysts for Science Policy (CaSP)</h3><p>Student Leader for Engagement at UW-Madison.</p></div></li>
+      <li><span class="k">Society</span><div><h3>SfN Neuronline Community Leader</h3><p>One of 15 leaders in the 2026 cohort. Current Society for Neuroscience member.</p></div></li>
+      <li><span class="k">Judging</span><div><h3>iGEM judging committee</h3><p>Evaluated international synthetic biology team projects.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="industry">
+  <div class="wrap">
+    <span class="label">Beyond the bench</span>
+    <h2>Science, with a business lens</h2>
+    <div class="cols">
+      <div>
+        <p>My PhD in biophysics included a minor in business studies. Alongside the research, I have worked with several firms evaluating business ideas, pitches, and venture funding, which gave me practice asking what a technology needs in order to become a product.</p>
+        <p>In 2026 my team reached the semifinals of the Midwest Healthcare Competition, placing in the top 10 of 35 teams.</p>
+      </div>
+      <div>
+        <p>Synthetic biology and microbiology have run through my career since iGEM. My current work in that area looks at synthetic microbial communities and their use in energy and waste applications.</p>
+        <p>I am open to conversations with biotech and healthcare teams working on neuroscience tools, imaging, and microbial systems.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="cv">
+  <div class="wrap">
+    <span class="label">CV</span>
+    <h2>Education and positions</h2>
+    <ul class="timeline">
+      <li><span class="y">2025 to now</span><div><strong>Postdoctoral researcher, Neuroscience</strong><span class="s">University of Wisconsin-Madison, Chapman Lab (HHMI)</span></div></li>
+      <li><span class="y">2019 to 2025</span><div><strong>PhD and MS, Biophysics</strong><span class="s">University of Wisconsin-Madison, with a minor in business studies</span></div></li>
+      <li><span class="y">2014 to 2019</span><div><strong>Integrated BS/MS, Biological Sciences</strong><span class="s">Indian Institute of Technology Madras</span></div></li>
+    </ul>
+    <div class="btns"><span class="tag">Placeholder</span><span class="hint">A downloadable CV (PDF) goes here.</span></div>
+  </div>
+</section>
+
+<section class="block" id="contact">
+  <div class="wrap">
+    <span class="label">Contact</span>
+    <h2>Get in touch</h2>
+    <div class="cols">
+      <div class="contact">
+        <div><span class="k">Email</span><span id="email" data-u="nikunjrmehta" data-d="gmail.com">nikunjrmehta [at] gmail [dot] com</span></div>
+        <div><span class="k">LinkedIn</span><a href="https://www.linkedin.com/in/nikunjrmehta/">linkedin.com/in/nikunjrmehta</a></div>
+        <div><span class="k">Scholar</span><a href="https://scholar.google.co.in/citations?user=HNjFNqgAAAAJ">Google Scholar profile</a></div>
+        <div><span class="k">Lab</span><a href="https://chapman.neuro.wisc.edu/">chapman.neuro.wisc.edu</a></div>
+      </div>
+      <form class="form" id="contact-form" novalidate>
+        <h3>Send a message</h3>
+        <label for="cf-name">Name<input id="cf-name" name="name" type="text" autocomplete="name" required maxlength="120"></label>
+        <label for="cf-email">Your email<input id="cf-email" name="email" type="email" autocomplete="email" required maxlength="200"></label>
+        <label for="cf-msg">Message<textarea id="cf-msg" name="message" required maxlength="4000"></textarea></label>
+        <div class="hp" aria-hidden="true"><label for="cf-web">Leave this field empty<input id="cf-web" name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
+        <button class="btn" type="submit">Send</button>
+        <p class="status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">© 2026 Nikunj Mehta. Prototype: sections marked "Placeholder" need content.</div></footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
