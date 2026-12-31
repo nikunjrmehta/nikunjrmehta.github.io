@@ -3,158 +3,352 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src https://formspree.io; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://www.googletagmanager.com; style-src 'self'; font-src 'self'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com https://*.googletagmanager.com; connect-src https://script.google.com https://script.googleusercontent.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; base-uri 'none'; form-action https://buttondown.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Nikunj Mehta</title>
-<meta name="claude:search" content="Personal academic website of a neuroscience postdoctoral researcher. One scrolling page with Home, Research, Publications, Talks and policy, Beyond the bench, CV and Contact sections, including a contact form. Quiet light and dark themes with an animated synaptic vesicle fusion diagram in the header. Resembles a minimal academic homepage or lab-member profile.">
-<meta name="description" content="Nikunj Mehta, PhD. Neuroscience postdoctoral researcher at UW-Madison studying synaptotagmin and synaptic vesicle fusion with super-resolution imaging.">
+<meta name="description" content="Nikunj Mehta, PhD. Postdoctoral scientist at UW-Madison studying how synaptic vesicles fuse, with work in computational genomics and synthetic biology.">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 
-<header class="nav">
-  <div class="wrap">
-    <a class="brand" href="#home">Nikunj Mehta</a>
-    <nav aria-label="Sections">
-      <ul>
-        <li><a href="#home">Home</a></li>
-        <li><a href="#research">Research</a></li>
-        <li><a href="#publications">Publications</a></li>
-        <li><a href="#talks">Talks and policy</a></li>
-        <li><a href="#industry">Beyond the bench</a></li>
-        <li><a href="#cv">CV</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </div>
-</header>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#home">Nikunj Mehta</a>
+  <nav aria-label="Sections"><ul>
+    <li><a href="#home">Home</a></li><li><a href="#research">Research</a></li><li><a href="#publications">Publications</a></li>
+    <li><a href="#talks">Talks and policy</a></li><li><a href="#industry">Beyond the bench</a></li><li><a href="#cv">CV</a></li><li><a href="#contact">Contact</a></li>
+  </ul></nav>
+</div></header>
 
-<section class="hero" id="home">
-  <div class="wrap">
+<section id="home">
+  <div class="hero"><div class="wrap">
     <div>
-      <span class="label">Neuroscience · UW-Madison</span>
+      <span class="label">Postdoctoral scientist, UW-Madison</span>
       <h1>Nikunj Mehta, PhD</h1>
-      <p class="lede">I study how calcium sensors on synaptic vesicles trigger neurotransmitter release, using super-resolution imaging in cultured hippocampal neurons.</p>
-      <p class="meta">Postdoctoral researcher, Chapman Lab, Department of Neuroscience and HHMI, University of Wisconsin-Madison.</p>
-      <div class="doors">
-        <a class="door" href="#research"><span class="label">For faculty committees</span><strong>Research and training</strong><span class="d">Questions, methods, and where the work is going.</span></a>
-        <a class="door" href="#industry"><span class="label">For industry</span><strong>Beyond the bench</strong><span class="d">Business training, venture evaluation, synthetic biology.</span></a>
+      <p class="lede">I study how calcium sensors and SNARE proteins trigger neurotransmitter release, and I use computation to read the genetics of dementia. I also write a daily science newsletter.</p>
+      <p class="meta">Chapman Lab, Department of Neuroscience and HHMI, University of Wisconsin-Madison</p>
+    </div>
+    <div class="portrait"><img src="assets/img/portrait.jpg" width="900" height="1125" alt="Portrait of Nikunj Mehta"></div>
+  </div></div>
+
+  <div class="about"><div class="wrap">
+    <div>
+      <h2>About</h2>
+      <p>I am a postdoctoral scientist in the Chapman Lab. My PhD and MS in Biophysics (with a minor in business studies) are from UW-Madison, and my integrated BS/MS in Biological Sciences is from IIT Madras. My work asks how the proteins on a synaptic vesicle sense calcium, assemble the fusion machinery, and open a pore, and I measure it with protein biochemistry, neuronal imaging, and nanoscale microscopy.</p>
+      <p>I also run independent work in computational genomics and synthetic biology, a thread that began with iGEM, and I write Bench to Bedside Notes, a daily plain-language newsletter on new papers. When I am not at the bench, I talk with policymakers and investors: I have briefed state legislators and evaluated biotech pitches and venture funding.</p>
+      <p>My work falls into three projects, plus a set of smaller ones:</p>
+      <div class="threes">
+        <a class="p1" href="#proj1"><b>Synaptotagmins 1 and 7</b><span>Two calcium sensors on two membranes</span></a>
+        <a class="p2" href="#proj2"><b>Membrane fusion</b><span>SNAREs, fusion pores and nanoscale mapping</span></a>
+        <a class="p3" href="#proj3"><b>Reading a dementia genome</b><span>Independent work on frontotemporal dementia risk loci</span></a>
+      </div>
+      <div class="linkrow">
+        <a class="pill" href="#contact">Email</a>
+        <a class="pill" href="https://scholar.google.co.in/citations?user=HNjFNqgAAAAJ" rel="noopener noreferrer">Google Scholar</a>
+        <a class="pill" href="https://www.linkedin.com/in/nikunjrmehta/" rel="noopener noreferrer">LinkedIn</a>
+        <a class="pill" href="https://chapman.neuro.wisc.edu/" rel="noopener noreferrer">Chapman Lab</a>
+        <a class="pill" href="https://bench-to-bedside-notes.pages.dev/" rel="noopener noreferrer">Bench to Bedside Notes</a>
       </div>
     </div>
-    <figure class="stage">
-      <canvas id="synapse" role="img" aria-label="Animated diagram of synaptic vesicles near a presynaptic membrane. Clicking triggers a calcium signal and one vesicle fuses with the membrane and releases neurotransmitter."></canvas>
-      <figcaption class="cap">Click to trigger Ca<sup>2+</sup> entry</figcaption>
-      <div class="sb"><i></i>~50 nm</div>
-      <div class="sb2">presynaptic terminal, schematic</div>
+    <aside class="news" aria-label="News">
+      <h2>News</h2>
+      <ul>
+        <li><span class="when">Mar 2027</span>Selected for the <a href="https://www.niddk.nih.gov/research-funding/at-niddk/training-employment/graduate-phd-postdoctoral/biophysics-fellows-research-conference" rel="noopener noreferrer">Biophysics Fellows Research Conference at the NIH</a>, March 4 and 5.</li>
+        <li><span class="when">2027</span>Named one of the SfN <a href="https://neuronline.sfn.org/community-leaders-program" rel="noopener noreferrer">Neuronline Community Leaders</a>.</li>
+        <li><span class="when">Sep 2026</span>Syt7 alternative splicing paper <a href="https://doi.org/10.1073/pnas.2601714123" rel="noopener noreferrer">published in PNAS</a>.</li>
+        <li><span class="when">2026</span>Invited to brief legislators and state senators at <a href="https://staterelations.wisc.edu/uw-madison-day-at-the-capitol" rel="noopener noreferrer">UW-Madison Day at the Capitol</a>.</li>
+      </ul>
+      <div class="subbox" id="subscribe">
+        <h3>Subscribe to Bench to Bedside Notes</h3>
+        <p>A plain-language story on a new paper every weekday, plus a Friday digest. You confirm your address by email first, and every email has an unsubscribe link.</p>
+        <form class="subform" action="https://buttondown.com/api/emails/embed-subscribe/nikunjrmehta" method="post">
+          <label for="sub-email">Email address</label>
+          <div class="subrow"><input type="email" name="email" id="sub-email" autocomplete="email" required><input type="hidden" value="1" name="embed"><button class="btn" type="submit">Subscribe</button></div>
+          <p class="fine">Handled by Buttondown. <a href="https://bench-to-bedside-notes.pages.dev/privacy/" rel="noopener noreferrer">Privacy notes</a></p>
+        </form>
+      </div>
+    </aside>
+  </div></div>
+
+  <div class="affil"><div class="wrap">
+    <div class="logo"><img src="assets/img/uw.png" width="400" height="265" alt="University of Wisconsin-Madison logo"><span class="nm">University of Wisconsin-Madison<small>Madison, Wisconsin, USA</small></span></div>
+    <div class="logo"><img src="assets/img/iitm.png" width="332" height="332" alt="IIT Madras logo"><span class="nm">Indian Institute of Technology Madras (IIT Madras)<small>Chennai, India</small></span></div>
+    <div class="logo"><img class="wide" src="assets/img/mit.png" width="600" height="141" alt="MIT logo"><span class="nm">Massachusetts Institute of Technology<small>Boston, USA</small></span></div>
+    <div class="logo"><img class="hh" src="assets/img/hhmi.png" width="500" height="174" alt="HHMI logo"><span class="nm">Howard Hughes Medical Institute</span></div>
+  </div></div>
+</section>
+
+<section class="block" id="research"><div class="wrap">
+  <h2>Research</h2>
+  <p class="intro">One question runs through the work: how does a small set of molecules decide when a synapse releases transmitter, and how much? Three projects approach it from different sides.</p>
+
+  <article class="proj p1" id="proj1">
+    <header>
+      <div><span class="pn">Project 1</span><h3>Synaptotagmins 1 and 7: two calcium sensors, one design</h3>
+      <p class="q">How do synaptotagmin 1 on synaptic vesicles and synaptotagmin 7 on the plasma membrane use linker-driven phase separation to set the speed and the memory of release?</p></div>
+      <span class="yrs">PhD 2019-2025, postdoc 2025-now</span>
+    </header>
+
+    <figure class="stage short" id="sytstage">
+      <div class="cv">
+        <canvas id="sytanim" role="img" aria-label="Animated diagram of a presynaptic terminal. Synaptotagmin 7 clusters sit in the plasma membrane at the active zone, and vesicles carrying synaptotagmin 1 sit below it. The button fires two action potentials in turn, and the second releases more vesicles than the first."></canvas>
+        <figcaption class="cap">Schematic, not to scale</figcaption>
+        <div class="ct" id="syt-cnt">Vesicles released: 0</div>
+      </div>
+      <div class="ctl">
+        <button class="btn" id="syt-go" type="button">Fire action potential 1</button>
+        <p id="syt-msg" aria-live="polite">At rest, synaptotagmin 1 links neighboring vesicles into a condensate, and synaptotagmin 7 clusters sit in the plasma membrane at the active zone.</p>
+      </div>
+      <div class="legend" aria-label="Legend">
+        <span><i class="lg-s1"></i>Synaptotagmin 1, on vesicles</span>
+        <span><i class="lg-s7"></i>Synaptotagmin 7, on the plasma membrane</span>
+        <span><i class="lg-ca3"></i><em>Ca<sup>2+</sup></em></span>
+        <span><i class="lg-nt"></i>Neurotransmitter</span>
+      </div>
     </figure>
-  </div>
-</section>
 
-<section class="block" id="research">
-  <div class="wrap">
-    <span class="label">Research</span>
-    <h2>How a calcium signal becomes a fusion event</h2>
     <div class="cols">
       <div>
-        <p>Neurons release neurotransmitter when synaptic vesicles fuse with the plasma membrane within a fraction of a millisecond of calcium entry. Synaptotagmin 1 and synaptotagmin 7 are two of the calcium sensors involved, and they differ in speed, calcium affinity, and the kind of release they support. My work asks where these sensors sit relative to vesicles and fusion sites, and how that arrangement shapes release.</p>
-        <p>To resolve that arrangement, I combine confocal imaging, STED super-resolution microscopy, and MINFLUX nanoscopy in dissociated rat hippocampal neuron cultures. The aim is to move from "the protein is at the synapse" to "the protein is this far from this vesicle, in this state."</p>
-        <p>The same questions bear on neurological disease, where small changes in release machinery can alter synaptic function. I am also interested in calcium and voltage imaging, and in genomics and proteomics of neurodegeneration, as ways to connect nanoscale mechanisms to circuits.</p>
+        <h4>The idea</h4>
+        <p>Two calcium sensors share one design. Synaptotagmin 1 sits mostly on synaptic vesicles, which are about 42 nm across, and triggers fast release. Synaptotagmin 7 is processed by proteolysis and anchored to the presynaptic plasma membrane by palmitoylation of its linker. There it forms clusters at the active zone and senses the calcium that lingers after a spike.</p>
+        <p>Both proteins carry a disordered juxtamembrane linker that lets copies assemble, and on a membrane surface that assembly is phase separation in two dimensions. On a vesicle, synaptotagmin 1 can assemble within one vesicle or reach across to a neighbor, and the contacts between vesicles clamp them together into a synaptic vesicle condensate. On the plasma membrane, synaptotagmin 7 assembles in the plane of the membrane, and alternative splicing of its linker decides whether the assembly stays liquid or turns into an aggregate.</p>
+        <h4>Side by side</h4>
+        <table class="cmp">
+          <thead><tr><th scope="col"><span class="vh">Property</span></th><th scope="col" class="c1">Synaptotagmin 1</th><th scope="col" class="c7">Synaptotagmin 7</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Sits on</th><td data-l="Synaptotagmin 1">Synaptic vesicles (about 80%) and the plasma membrane (about 20%)</td><td data-l="Synaptotagmin 7">The presynaptic plasma membrane, in clusters at the active zone</td></tr>
+            <tr><th scope="row">Calcium sensing</th><td data-l="Synaptotagmin 1">Fast, low affinity</td><td data-l="Synaptotagmin 7">Slow, high affinity</td></tr>
+            <tr><th scope="row">Role in release</th><td data-l="Synaptotagmin 1">Triggers synchronous release and clamps spontaneous release</td><td data-l="Synaptotagmin 7">Paired-pulse facilitation, resistance to depression, asynchronous release, and activity-dependent docking</td></tr>
+            <tr><th scope="row">Phase behavior</th><td data-l="Synaptotagmin 1">The lysine-rich linker drives liquid-liquid phase separation</td><td data-l="Synaptotagmin 7">Splicing sets it: alpha and beta form droplets, gamma forms aggregates</td></tr>
+            <tr><th scope="row">Effect of calcium on droplets</th><td data-l="Synaptotagmin 1">Promotes them</td><td data-l="Synaptotagmin 7">No effect</td></tr>
+          </tbody>
+        </table>
+        <h4>The bigger picture</h4>
+        <ul class="finds">
+          <li><b>Linkers set the phase behavior.</b> In FRAP, alpha and beta synaptotagmin 7 droplets recovered 74% and 62% of their signal, while gamma aggregates recovered 18%. A lysine-rich region of the synaptotagmin 1 linker is necessary and sufficient for its phase separation.</li>
+          <li><b>Liquid or aggregated matters.</b> In hippocampal neurons the three synaptotagmin 7 isoforms differ in paired-pulse facilitation and in resistance to depression, which separates two forms of short-term plasticity.</li>
+          <li><b>Where they sit.</b> Two-color MINFLUX placed synaptotagmin 7 clusters inside the active zone, mostly toward its boundary. Synaptotagmin 1 clusters spread more widely across the bouton, with a share near the active zone and partial overlap with synaptotagmin 7.</li>
+          <li><b>Calcium sensitivity.</b> Condensation lowers the calcium sensitivity of synaptotagmin 1, and calcium and anionic phospholipids promote it, which gives a feedback loop for tuning fusion. Every one of the ten calcium ligands is required for synchronous release, and two human C2B mutations are dominant negative.</li>
+          <li><b>Kinetics, to explore.</b> How fast condensates form, dissolve and release vesicles, and how that timing sets the speed of release, is the open question. Where the two synaptotagmins differ in speed is part of it.</li>
+        </ul>
       </div>
-      <aside class="res" aria-label="Resolution comparison">
-        <h3>Why the imaging method matters</h3>
-        <div class="row"><span>Confocal</span><span class="bar"><b class="w100"></b></span><span class="v">~250 nm</span></div>
-        <div class="row"><span>STED</span><span class="bar"><b class="w20"></b></span><span class="v">~50 nm</span></div>
-        <div class="row"><span>MINFLUX</span><span class="bar"><b class="w1"></b></span><span class="v">~2 nm</span></div>
-        <p class="note">Approximate lateral resolution, drawn to one linear scale. A synaptic vesicle is about 40 nm across, so only the last two methods can place a protein relative to a single vesicle.</p>
-      </aside>
+      <div class="side">
+        <div class="mock"><svg class="fig" viewBox="0 0 460 150" role="img" aria-label="Domain layout of synaptotagmin 1 and synaptotagmin 7, each with a transmembrane region, a juxtamembrane linker and two C2 domains"><text x="8" y="16" class="lb2">A. Domain layout, N to C terminus</text><text x="8" y="38" class="lb3">Synaptotagmin 1</text><rect x="8" y="44" width="56" height="24" rx="4" class="d1"/><text x="36" y="60" class="dt" text-anchor="middle">Luminal</text><rect x="68" y="44" width="34" height="24" rx="4" class="d2"/><text x="85" y="60" class="dt" text-anchor="middle">TM</text><rect x="106" y="44" width="124" height="24" rx="4" class="d3"/><text x="168" y="60" class="dt" text-anchor="middle">Linker (Lys-rich)</text><rect x="234" y="44" width="100" height="24" rx="12" class="d4"/><text x="284" y="60" class="dt" text-anchor="middle">C2A</text><rect x="338" y="44" width="100" height="24" rx="12" class="d4"/><text x="388" y="60" class="dt" text-anchor="middle">C2B</text><text x="8" y="92" class="lb3">Synaptotagmin 7</text><rect x="8" y="98" width="56" height="24" rx="4" class="d1"/><text x="36" y="114" class="dt" text-anchor="middle">N-term</text><rect x="68" y="98" width="34" height="24" rx="4" class="d2"/><text x="85" y="114" class="dt" text-anchor="middle">TM</text><rect x="106" y="98" width="124" height="24" rx="4" class="d3"/><text x="168" y="114" class="dt" text-anchor="middle">Linker (spliced)</text><rect x="234" y="98" width="100" height="24" rx="12" class="d4"/><text x="284" y="114" class="dt" text-anchor="middle">C2A</text><rect x="338" y="98" width="100" height="24" rx="12" class="d4"/><text x="388" y="114" class="dt" text-anchor="middle">C2B</text><text x="8" y="146" class="cap2">The syt7 linker is spliced and palmitoylated.</text></svg></div>
+        <div class="mock"><svg class="fig" viewBox="0 0 440 348" role="img" aria-label="Cross-section schematic: synaptotagmin 7 clusters in the presynaptic plasma membrane at the active zone, and synaptotagmin 1 on a cluster of synaptic vesicles linked into a condensate"><text x="12" y="20" class="lb2">B. Where each one sits</text><text x="14" y="50" class="sm2">synaptic cleft</text><rect x="12" y="62" width="416" height="9" rx="4" class="pm"/><path d="M98 56V50H342V56" class="azb"/><text x="220" y="45" class="sm2" text-anchor="middle">active zone</text><path d="M118.0 71.0L118.0 93.0" class="s7s"/><circle cx="114.4" cy="95.0" r="3.4" class="s7"/><circle cx="121.6" cy="95.0" r="3.4" class="s7"/><path d="M134.0 71.0L134.0 93.0" class="s7s"/><circle cx="130.4" cy="95.0" r="3.4" class="s7"/><circle cx="137.6" cy="95.0" r="3.4" class="s7"/><path d="M150.0 71.0L150.0 93.0" class="s7s"/><circle cx="146.4" cy="95.0" r="3.4" class="s7"/><circle cx="153.6" cy="95.0" r="3.4" class="s7"/><path d="M166.0 71.0L166.0 93.0" class="s7s"/><circle cx="162.4" cy="95.0" r="3.4" class="s7"/><circle cx="169.6" cy="95.0" r="3.4" class="s7"/><path d="M182.0 71.0L182.0 93.0" class="s7s"/><circle cx="178.4" cy="95.0" r="3.4" class="s7"/><circle cx="185.6" cy="95.0" r="3.4" class="s7"/><path d="M258.0 71.0L258.0 93.0" class="s7s"/><circle cx="254.4" cy="95.0" r="3.4" class="s7"/><circle cx="261.6" cy="95.0" r="3.4" class="s7"/><path d="M274.0 71.0L274.0 93.0" class="s7s"/><circle cx="270.4" cy="95.0" r="3.4" class="s7"/><circle cx="277.6" cy="95.0" r="3.4" class="s7"/><path d="M290.0 71.0L290.0 93.0" class="s7s"/><circle cx="286.4" cy="95.0" r="3.4" class="s7"/><circle cx="293.6" cy="95.0" r="3.4" class="s7"/><path d="M306.0 71.0L306.0 93.0" class="s7s"/><circle cx="302.4" cy="95.0" r="3.4" class="s7"/><circle cx="309.6" cy="95.0" r="3.4" class="s7"/><path d="M322.0 71.0L322.0 93.0" class="s7s"/><circle cx="318.4" cy="95.0" r="3.4" class="s7"/><circle cx="325.6" cy="95.0" r="3.4" class="s7"/><ellipse cx="150" cy="88" rx="50" ry="26" class="cl7"/><ellipse cx="290" cy="88" rx="50" ry="26" class="cl7"/><text x="150" y="130" class="lb3" text-anchor="middle">syt7 clusters</text><text x="290" y="130" class="lb3" text-anchor="middle">syt7 clusters</text><circle cx="156" cy="170" r="15" class="vb"/><path d="M168.1 178.8L173.0 182.3" class="s1s"/><circle cx="172.6" cy="185.1" r="2.2" class="s1"/><circle cx="175.5" cy="181.2" r="2.2" class="s1"/><path d="M158.3 184.8L159.3 190.7" class="s1s"/><circle cx="157.1" cy="192.4" r="2.2" class="s1"/><circle cx="161.9" cy="191.7" r="2.2" class="s1"/><path d="M147.2 182.1L143.7 187.0" class="s1s"/><circle cx="140.9" cy="186.6" r="2.2" class="s1"/><circle cx="144.8" cy="189.5" r="2.2" class="s1"/><path d="M141.2 172.3L135.3 173.3" class="s1s"/><circle cx="133.6" cy="171.1" r="2.2" class="s1"/><circle cx="134.3" cy="175.9" r="2.2" class="s1"/><path d="M143.9 161.2L139.0 157.7" class="s1s"/><circle cx="139.4" cy="154.9" r="2.2" class="s1"/><circle cx="136.5" cy="158.8" r="2.2" class="s1"/><path d="M153.7 155.2L152.7 149.3" class="s1s"/><circle cx="154.9" cy="147.6" r="2.2" class="s1"/><circle cx="150.1" cy="148.3" r="2.2" class="s1"/><path d="M164.8 157.9L168.3 153.0" class="s1s"/><circle cx="171.1" cy="153.4" r="2.2" class="s1"/><circle cx="167.2" cy="150.5" r="2.2" class="s1"/><path d="M170.8 167.7L176.7 166.7" class="s1s"/><circle cx="178.4" cy="168.9" r="2.2" class="s1"/><circle cx="177.7" cy="164.1" r="2.2" class="s1"/><circle cx="220" cy="170" r="15" class="vb"/><path d="M234.1 175.1L239.7 177.2" class="s1s"/><circle cx="240.2" cy="179.9" r="2.2" class="s1"/><circle cx="241.8" cy="175.4" r="2.2" class="s1"/><path d="M226.3 183.6L228.9 189.0" class="s1s"/><circle cx="227.3" cy="191.2" r="2.2" class="s1"/><circle cx="231.6" cy="189.2" r="2.2" class="s1"/><path d="M214.9 184.1L212.8 189.7" class="s1s"/><circle cx="210.1" cy="190.2" r="2.2" class="s1"/><circle cx="214.6" cy="191.8" r="2.2" class="s1"/><path d="M206.4 176.3L201.0 178.9" class="s1s"/><circle cx="198.8" cy="177.3" r="2.2" class="s1"/><circle cx="200.8" cy="181.6" r="2.2" class="s1"/><path d="M205.9 164.9L200.3 162.8" class="s1s"/><circle cx="199.8" cy="160.1" r="2.2" class="s1"/><circle cx="198.2" cy="164.6" r="2.2" class="s1"/><path d="M213.7 156.4L211.1 151.0" class="s1s"/><circle cx="212.7" cy="148.8" r="2.2" class="s1"/><circle cx="208.4" cy="150.8" r="2.2" class="s1"/><path d="M225.1 155.9L227.2 150.3" class="s1s"/><circle cx="229.9" cy="149.8" r="2.2" class="s1"/><circle cx="225.4" cy="148.2" r="2.2" class="s1"/><path d="M233.6 163.7L239.0 161.1" class="s1s"/><circle cx="241.2" cy="162.7" r="2.2" class="s1"/><circle cx="239.2" cy="158.4" r="2.2" class="s1"/><circle cx="284" cy="170" r="15" class="vb"/><path d="M299.0 171.0L304.9 171.5" class="s1s"/><circle cx="306.1" cy="174.0" r="2.2" class="s1"/><circle cx="306.4" cy="169.2" r="2.2" class="s1"/><path d="M293.8 181.3L297.8 185.8" class="s1s"/><circle cx="296.8" cy="188.4" r="2.2" class="s1"/><circle cx="300.5" cy="185.3" r="2.2" class="s1"/><path d="M283.0 185.0L282.5 190.9" class="s1s"/><circle cx="280.0" cy="192.1" r="2.2" class="s1"/><circle cx="284.8" cy="192.4" r="2.2" class="s1"/><path d="M272.7 179.8L268.2 183.8" class="s1s"/><circle cx="265.6" cy="182.8" r="2.2" class="s1"/><circle cx="268.7" cy="186.5" r="2.2" class="s1"/><path d="M269.0 169.0L263.1 168.5" class="s1s"/><circle cx="261.9" cy="166.0" r="2.2" class="s1"/><circle cx="261.6" cy="170.8" r="2.2" class="s1"/><path d="M274.2 158.7L270.2 154.2" class="s1s"/><circle cx="271.2" cy="151.6" r="2.2" class="s1"/><circle cx="267.5" cy="154.7" r="2.2" class="s1"/><path d="M285.0 155.0L285.5 149.1" class="s1s"/><circle cx="288.0" cy="147.9" r="2.2" class="s1"/><circle cx="283.2" cy="147.6" r="2.2" class="s1"/><path d="M295.3 160.2L299.8 156.2" class="s1s"/><circle cx="302.4" cy="157.2" r="2.2" class="s1"/><circle cx="299.3" cy="153.5" r="2.2" class="s1"/><circle cx="188" cy="222" r="15" class="vb"/><path d="M201.2 229.0L206.5 231.9" class="s1s"/><circle cx="206.6" cy="234.6" r="2.2" class="s1"/><circle cx="208.8" cy="230.4" r="2.2" class="s1"/><path d="M192.4 236.3L194.1 242.1" class="s1s"/><circle cx="192.2" cy="244.0" r="2.2" class="s1"/><circle cx="196.8" cy="242.6" r="2.2" class="s1"/><path d="M181.0 235.2L178.1 240.5" class="s1s"/><circle cx="175.4" cy="240.6" r="2.2" class="s1"/><circle cx="179.6" cy="242.8" r="2.2" class="s1"/><path d="M173.7 226.4L167.9 228.1" class="s1s"/><circle cx="166.0" cy="226.2" r="2.2" class="s1"/><circle cx="167.4" cy="230.8" r="2.2" class="s1"/><path d="M174.8 215.0L169.5 212.1" class="s1s"/><circle cx="169.4" cy="209.4" r="2.2" class="s1"/><circle cx="167.2" cy="213.6" r="2.2" class="s1"/><path d="M183.6 207.7L181.9 201.9" class="s1s"/><circle cx="183.8" cy="200.0" r="2.2" class="s1"/><circle cx="179.2" cy="201.4" r="2.2" class="s1"/><path d="M195.0 208.8L197.9 203.5" class="s1s"/><circle cx="200.6" cy="203.4" r="2.2" class="s1"/><circle cx="196.4" cy="201.2" r="2.2" class="s1"/><path d="M202.3 217.6L208.1 215.9" class="s1s"/><circle cx="210.0" cy="217.8" r="2.2" class="s1"/><circle cx="208.6" cy="213.2" r="2.2" class="s1"/><circle cx="252" cy="222" r="15" class="vb"/><path d="M266.7 225.1L272.5 226.4" class="s1s"/><circle cx="273.3" cy="229.0" r="2.2" class="s1"/><circle cx="274.3" cy="224.3" r="2.2" class="s1"/><path d="M260.2 234.6L263.4 239.6" class="s1s"/><circle cx="262.1" cy="242.0" r="2.2" class="s1"/><circle cx="266.2" cy="239.4" r="2.2" class="s1"/><path d="M248.9 236.7L247.6 242.5" class="s1s"/><circle cx="245.0" cy="243.3" r="2.2" class="s1"/><circle cx="249.7" cy="244.3" r="2.2" class="s1"/><path d="M239.4 230.2L234.4 233.4" class="s1s"/><circle cx="232.0" cy="232.1" r="2.2" class="s1"/><circle cx="234.6" cy="236.2" r="2.2" class="s1"/><path d="M237.3 218.9L231.5 217.6" class="s1s"/><circle cx="230.7" cy="215.0" r="2.2" class="s1"/><circle cx="229.7" cy="219.7" r="2.2" class="s1"/><path d="M243.8 209.4L240.6 204.4" class="s1s"/><circle cx="241.9" cy="202.0" r="2.2" class="s1"/><circle cx="237.8" cy="204.6" r="2.2" class="s1"/><path d="M255.1 207.3L256.4 201.5" class="s1s"/><circle cx="259.0" cy="200.7" r="2.2" class="s1"/><circle cx="254.3" cy="199.7" r="2.2" class="s1"/><path d="M264.6 213.8L269.6 210.6" class="s1s"/><circle cx="272.0" cy="211.9" r="2.2" class="s1"/><circle cx="269.4" cy="207.8" r="2.2" class="s1"/><circle cx="220" cy="274" r="15" class="vb"/><path d="M234.1 279.1L239.7 281.2" class="s1s"/><circle cx="240.2" cy="283.9" r="2.2" class="s1"/><circle cx="241.8" cy="279.4" r="2.2" class="s1"/><path d="M226.3 287.6L228.9 293.0" class="s1s"/><circle cx="227.3" cy="295.2" r="2.2" class="s1"/><circle cx="231.6" cy="293.2" r="2.2" class="s1"/><path d="M214.9 288.1L212.8 293.7" class="s1s"/><circle cx="210.1" cy="294.2" r="2.2" class="s1"/><circle cx="214.6" cy="295.8" r="2.2" class="s1"/><path d="M206.4 280.3L201.0 282.9" class="s1s"/><circle cx="198.8" cy="281.3" r="2.2" class="s1"/><circle cx="200.8" cy="285.6" r="2.2" class="s1"/><path d="M205.9 268.9L200.3 266.8" class="s1s"/><circle cx="199.8" cy="264.1" r="2.2" class="s1"/><circle cx="198.2" cy="268.6" r="2.2" class="s1"/><path d="M213.7 260.4L211.1 255.0" class="s1s"/><circle cx="212.7" cy="252.8" r="2.2" class="s1"/><circle cx="208.4" cy="254.8" r="2.2" class="s1"/><path d="M225.1 259.9L227.2 254.3" class="s1s"/><circle cx="229.9" cy="253.8" r="2.2" class="s1"/><circle cx="225.4" cy="252.2" r="2.2" class="s1"/><path d="M233.6 267.7L239.0 265.1" class="s1s"/><circle cx="241.2" cy="266.7" r="2.2" class="s1"/><circle cx="239.2" cy="262.4" r="2.2" class="s1"/><path d="M181.0 170.0L195.0 170.0" class="tt"/><path d="M245.0 170.0L259.0 170.0" class="tt"/><path d="M169.1 191.3L174.9 200.7" class="tt"/><path d="M206.9 191.3L201.1 200.7" class="tt"/><path d="M233.1 191.3L238.9 200.7" class="tt"/><path d="M270.9 191.3L265.1 200.7" class="tt"/><path d="M213.0 222.0L227.0 222.0" class="tt"/><path d="M201.1 243.3L206.9 252.7" class="tt"/><path d="M238.9 243.3L233.1 252.7" class="tt"/><rect x="118" y="136" width="204" height="170" rx="85" class="cl1"/><text x="332" y="212" class="lb3">syt1 on vesicles</text><text x="332" y="227" class="sm2">linked into a</text><text x="332" y="241" class="sm2">condensate</text><circle cx="30" cy="326" r="4.5" class="s1"/><text x="40" y="330" class="sm2">Synaptotagmin 1</text><circle cx="160" cy="326" r="4.5" class="s7"/><text x="170" y="330" class="sm2">Synaptotagmin 7</text><text x="12" y="344" class="cap2">Schematic, not to scale. Vesicles are about 42 nm across.</text></svg></div>
+        <div class="mock"><svg class="fig" viewBox="0 0 440 232" role="img" aria-label="Schematic after the paper: syt1 linker and syt7 alpha and beta form separate round droplets, and syt7 gamma forms an irregular clumped aggregate of small particles"><text x="12" y="18" class="lb2">C. What the linker does</text><rect x="10" y="30" width="120" height="120" rx="6" class="mic"/><circle cx="34.1" cy="105.5" r="5.6" class="drop1"/><circle cx="73.8" cy="75.9" r="4.4" class="drop1"/><circle cx="70.8" cy="41.2" r="4.3" class="drop1"/><circle cx="26.3" cy="48.4" r="6.2" class="drop1"/><circle cx="103.3" cy="51.7" r="6.1" class="drop1"/><circle cx="83.2" cy="136.5" r="5.1" class="drop1"/><circle cx="59.6" cy="137.7" r="6.9" class="drop1"/><circle cx="107.8" cy="67.8" r="4.2" class="drop1"/><circle cx="30.0" cy="70.0" r="4.7" class="drop1"/><circle cx="57.3" cy="94.8" r="7.2" class="drop1"/><circle cx="89.5" cy="64.9" r="8.0" class="drop1"/><circle cx="61.4" cy="117.0" r="4.6" class="drop1"/><circle cx="96.3" cy="97.3" r="7.3" class="drop1"/><text x="70.0" y="174" class="lb3" text-anchor="middle">syt1 linker</text><text x="70.0" y="189" class="sm2" text-anchor="middle">liquid droplets</text><rect x="160" y="30" width="120" height="120" rx="6" class="mic"/><circle cx="201.4" cy="109.6" r="6.9" class="drop7"/><circle cx="228.2" cy="85.5" r="5.7" class="drop7"/><circle cx="264.7" cy="87.4" r="6.8" class="drop7"/><circle cx="175.2" cy="110.6" r="6.0" class="drop7"/><circle cx="270.4" cy="122.9" r="5.9" class="drop7"/><circle cx="215.9" cy="54.2" r="3.1" class="drop7"/><circle cx="193.0" cy="78.3" r="3.6" class="drop7"/><circle cx="178.0" cy="84.9" r="6.9" class="drop7"/><circle cx="260.3" cy="138.0" r="4.6" class="drop7"/><circle cx="185.5" cy="61.4" r="3.7" class="drop7"/><circle cx="218.4" cy="99.4" r="4.1" class="drop7"/><circle cx="226.9" cy="137.4" r="4.7" class="drop7"/><circle cx="174.5" cy="130.7" r="6.0" class="drop7"/><circle cx="175.2" cy="45.7" r="5.9" class="drop7"/><circle cx="205.4" cy="39.2" r="3.5" class="drop7"/><circle cx="231.4" cy="54.8" r="6.9" class="drop7"/><circle cx="203.1" cy="64.8" r="3.5" class="drop7"/><text x="220.0" y="174" class="lb3" text-anchor="middle">syt7 alpha, beta</text><text x="220.0" y="189" class="sm2" text-anchor="middle">liquid droplets</text><rect x="310" y="30" width="120" height="120" rx="6" class="mic"/><circle cx="370.0" cy="90.0" r="2.7" class="drop7"/><circle cx="370.5" cy="85.7" r="2.7" class="drop7"/><circle cx="375.0" cy="89.1" r="2.7" class="drop7"/><circle cx="375.7" cy="94.2" r="2.7" class="drop7"/><circle cx="370.8" cy="94.5" r="2.7" class="drop7"/><circle cx="380.0" cy="87.6" r="2.7" class="drop7"/><circle cx="379.7" cy="82.9" r="2.7" class="drop7"/><circle cx="382.9" cy="81.3" r="2.7" class="drop7"/><circle cx="380.1" cy="78.7" r="2.7" class="drop7"/><circle cx="386.2" cy="83.4" r="2.7" class="drop7"/><circle cx="378.5" cy="75.5" r="2.7" class="drop7"/><circle cx="383.9" cy="87.8" r="2.7" class="drop7"/><circle cx="373.6" cy="98.1" r="2.7" class="drop7"/><circle cx="390.4" cy="81.9" r="2.7" class="drop7"/><circle cx="374.8" cy="76.8" r="2.7" class="drop7"/><circle cx="388.0" cy="87.0" r="2.7" class="drop7"/><circle cx="378.9" cy="70.8" r="2.7" class="drop7"/><circle cx="368.4" cy="81.1" r="2.7" class="drop7"/><circle cx="378.8" cy="95.2" r="2.7" class="drop7"/><circle cx="367.7" cy="94.1" r="2.7" class="drop7"/><circle cx="382.8" cy="67.5" r="2.7" class="drop7"/><circle cx="373.8" cy="102.6" r="2.7" class="drop7"/><circle cx="393.3" cy="79.0" r="2.7" class="drop7"/><circle cx="387.5" cy="69.2" r="2.7" class="drop7"/><circle cx="380.7" cy="99.2" r="2.7" class="drop7"/><circle cx="381.1" cy="64.4" r="2.7" class="drop7"/><circle cx="391.5" cy="90.3" r="2.7" class="drop7"/><circle cx="385.6" cy="97.9" r="2.7" class="drop7"/><circle cx="391.4" cy="70.7" r="2.7" class="drop7"/><circle cx="396.2" cy="87.9" r="2.7" class="drop7"/><circle cx="398.8" cy="84.0" r="2.7" class="drop7"/><circle cx="402.1" cy="82.4" r="2.7" class="drop7"/><circle cx="381.5" cy="103.1" r="2.7" class="drop7"/><circle cx="393.2" cy="66.4" r="2.7" class="drop7"/><circle cx="405.1" cy="78.3" r="2.7" class="drop7"/><circle cx="363.7" cy="97.4" r="2.7" class="drop7"/><circle cx="358.9" cy="97.5" r="2.7" class="drop7"/><circle cx="355.4" cy="97.9" r="2.7" class="drop7"/><circle cx="351.6" cy="101.1" r="2.7" class="drop7"/><circle cx="348.2" cy="102.0" r="2.7" class="drop7"/><circle cx="343.8" cy="103.0" r="2.7" class="drop7"/><circle cx="403.7" cy="87.3" r="2.7" class="drop7"/><circle cx="379.1" cy="62.3" r="2.7" class="drop7"/><circle cx="377.1" cy="59.1" r="2.7" class="drop7"/><circle cx="394.7" cy="62.0" r="2.7" class="drop7"/><circle cx="409.7" cy="80.3" r="2.7" class="drop7"/><circle cx="345.1" cy="107.8" r="2.7" class="drop7"/><circle cx="353.7" cy="93.4" r="2.7" class="drop7"/><circle cx="412.0" cy="84.9" r="2.7" class="drop7"/><circle cx="396.0" cy="57.1" r="2.7" class="drop7"/><circle cx="400.1" cy="53.8" r="2.7" class="drop7"/><circle cx="366.4" cy="76.7" r="2.7" class="drop7"/><circle cx="342.6" cy="99.9" r="2.7" class="drop7"/><circle cx="416.8" cy="85.5" r="2.7" class="drop7"/><circle cx="416.7" cy="80.7" r="2.7" class="drop7"/><circle cx="387.5" cy="102.4" r="2.7" class="drop7"/><circle cx="420.5" cy="76.9" r="2.7" class="drop7"/><circle cx="398.7" cy="89.8" r="2.7" class="drop7"/><circle cx="363.3" cy="74.4" r="2.7" class="drop7"/><circle cx="377.1" cy="54.9" r="2.7" class="drop7"/><circle cx="423.7" cy="73.9" r="2.7" class="drop7"/><circle cx="406.9" cy="89.9" r="2.7" class="drop7"/><circle cx="348.0" cy="111.7" r="2.7" class="drop7"/><circle cx="351.8" cy="113.6" r="2.7" class="drop7"/><circle cx="403.3" cy="93.5" r="2.7" class="drop7"/><circle cx="426.4" cy="78.4" r="2.7" class="drop7"/><circle cx="373.8" cy="105.6" r="2.7" class="drop7"/><circle cx="346.5" cy="115.8" r="2.7" class="drop7"/><circle cx="373.5" cy="60.4" r="2.7" class="drop7"/><circle cx="409.3" cy="75.3" r="2.7" class="drop7"/><circle cx="379.5" cy="50.3" r="2.7" class="drop7"/><circle cx="347.4" cy="120.9" r="2.7" class="drop7"/><circle cx="421.1" cy="88.5" r="2.7" class="drop7"/><circle cx="340.3" cy="96.1" r="2.7" class="drop7"/><circle cx="403.8" cy="51.9" r="2.7" class="drop7"/><circle cx="344.9" cy="123.4" r="2.7" class="drop7"/><circle cx="382.6" cy="46.8" r="2.7" class="drop7"/><circle cx="406.3" cy="49.5" r="2.7" class="drop7"/><circle cx="423.6" cy="91.5" r="2.7" class="drop7"/><circle cx="423.1" cy="86.5" r="2.7" class="drop7"/><circle cx="342.3" cy="127.5" r="2.7" class="drop7"/><circle cx="340.9" cy="132.1" r="2.7" class="drop7"/><circle cx="339.3" cy="102.4" r="2.7" class="drop7"/><circle cx="407.7" cy="47.3" r="2.7" class="drop7"/><circle cx="337.2" cy="130.2" r="2.7" class="drop7"/><circle cx="423.6" cy="94.1" r="2.7" class="drop7"/><circle cx="344.5" cy="131.2" r="2.7" class="drop7"/><circle cx="421.3" cy="69.8" r="2.7" class="drop7"/><circle cx="373.6" cy="109.8" r="2.7" class="drop7"/><circle cx="419.5" cy="66.6" r="2.7" class="drop7"/><circle cx="407.5" cy="49.8" r="2.7" class="drop7"/><circle cx="364.6" cy="69.8" r="2.7" class="drop7"/><circle cx="375.3" cy="114.5" r="2.7" class="drop7"/><circle cx="386.7" cy="43.4" r="2.7" class="drop7"/><circle cx="418.9" cy="61.6" r="2.7" class="drop7"/><text x="370.0" y="174" class="lb3" text-anchor="middle">syt7 gamma</text><text x="370.0" y="189" class="sm2" text-anchor="middle">aggregate</text><text x="12" y="222" class="cap2">Schematic after Fig. 1D of the PNAS paper.</text></svg></div>
+        <h4>Methods</h4>
+        <ul class="chipset"><li>Protein purification</li><li>ITC and DLS</li><li>FRAP</li><li>LLPS assays</li><li>Hippocampal neuron culture</li><li>Lentiviral expression</li><li>iGluSnFR imaging</li></ul>
+        <h4>Papers</h4>
+        <ul class="papers">
+          <li><span class="st">Nature Communications 2024</span>The juxtamembrane linker of synaptotagmin 1 regulates Ca<sup>2+</sup> binding via liquid-liquid phase separation <a class="lk" href="https://doi.org/10.1038/s41467-023-44414-5" rel="noopener noreferrer">Link</a></li>
+          <li><span class="st">PNAS 2026</span>Alternative splicing of synaptotagmin 7 regulates oligomerization and short-term synaptic plasticity <a class="lk" href="https://doi.org/10.1073/pnas.2601714123" rel="noopener noreferrer">Link</a></li>
+          <li><span class="st">bioRxiv 2026</span>Functional mapping of synaptotagmin 1 Ca<sup>2+</sup> ligands in excitation-secretion coupling <a class="lk" href="https://doi.org/10.64898/2026.11.12.766256" rel="noopener noreferrer">Link</a></li>
+        </ul>
+      </div>
+    </div>
+  </article>
+
+  <article class="proj p2" id="proj2">
+    <header>
+      <div><span class="pn">Project 2</span><h3>Membrane fusion: how vesicles fuse, and how to see it</h3>
+      <p class="q">How do SNAREs and synaptotagmins turn a docked vesicle into a release event?</p></div>
+      <span class="yrs">PhD 2019-2025, postdoc 2025-now</span>
+    </header>
+    <div class="cols">
+      <div>
+        <h4>What I found and what is underway</h4>
+        <ul class="finds">
+          <li><b>Synaptotagmin 7 builds large, stable fusion pores.</b> Compared with synaptotagmin 1, it penetrates membranes more robustly and promotes larger, more stable pores (contributing author).</li>
+          <li><b>Syt7 sits inside the active zone.</b> STED and two-color 3D MINFLUX imaging placed all three syt7 isoforms in active zone-associated clusters that colocalize with syt1, with syt7 clusters positioned within the active zone.</li>
+          <li><b>In progress: SNARE assembly.</b> A multi-scale framework of reconstituted fusion assays, real-time FRET, mutational analysis, toxin perturbation and FLIM-FRET asks how calcium-dependent synaptotagmin regulation controls productive SNARE zippering in neurons and pancreatic beta cells, and how toxins or disease mutations disrupt it.</li>
+          <li><b>In progress: full collapse or kiss-and-run?</b> A quantum dot-based optical assay, combined with iGluSnFR and synaptotagmin 1 perturbations, tests which fusion mode hippocampal synapses use.</li>
+        </ul>
+      </div>
+      <div class="side">
+        <figure class="stage">
+          <div class="cv">
+            <canvas id="synapse" role="img" aria-label="Animated diagram of synaptic vesicles near a presynaptic membrane. Clicking triggers calcium entry, and one vesicle fuses with the membrane and releases orange neurotransmitter spheres."></canvas>
+            <figcaption class="cap">Click to trigger Ca<sup>2+</sup> entry</figcaption>
+            <div class="sb"><i></i>~50 nm</div>
+            <div class="sb2">presynaptic terminal, schematic</div>
+          </div>
+          <div class="legend" aria-label="Legend">
+            <span><i class="lg-ves"></i>Synaptic vesicle</span>
+            <span><i class="lg-nt"></i>Neurotransmitter</span>
+            <span><i class="lg-ca"></i><em>Ca<sup>2+</sup> entry</em></span>
+          </div>
+        </figure>
+        
+        <h4>Methods</h4>
+        <ul class="chipset"><li>Confocal and Airyscan</li><li>STED</li><li>Two-color 3D MINFLUX</li><li>Reconstituted fusion assays</li><li>FRET and FLIM-FRET</li><li>Quantum dot assays</li><li>Coarse-grained MD (Martini)</li></ul>
+        <div class="res" role="img" aria-label="Approximate lateral resolution of confocal, STED and MINFLUX">
+          <h4>Why the imaging method matters</h4>
+          <div class="row"><span>Confocal</span><span class="bar"><b class="w100"></b></span><span class="v">~250 nm</span></div>
+          <div class="row"><span>STED</span><span class="bar"><b class="w20"></b></span><span class="v">~50 nm</span></div>
+          <div class="row"><span>MINFLUX</span><span class="bar"><b class="w1"></b></span><span class="v">~2 nm</span></div>
+          <p class="note">Approximate lateral resolution on one scale. A synaptic vesicle is about 40 nm across.</p>
+        </div>
+        <h4>Papers</h4>
+        <ul class="papers">
+          <li><span class="st">Nature Communications 2023</span>Synaptotagmin-7 outperforms synaptotagmin-1 to promote the formation of large, stable fusion pores via robust membrane penetration <a class="lk" href="https://doi.org/10.1038/s41467-023-42497-8" rel="noopener noreferrer">Link</a></li>
+          <li><span class="st">PNAS 2026</span>Syt7 splicing paper (MINFLUX and STED mapping) <a class="lk" href="https://doi.org/10.1073/pnas.2601714123" rel="noopener noreferrer">Link</a></li>
+        </ul>
+      </div>
+    </div>
+  </article>
+
+  <article class="proj p3" id="proj3">
+    <header>
+      <div><span class="pn">Project 3, independent work</span><h3>Reading a dementia genome</h3>
+      <p class="q">Which of the many frontotemporal dementia risk variants are real signals, in which tissue, and acting on which gene?</p></div>
+      <span class="yrs">2025-now</span>
+    </header>
+    <div class="cols">
+      <div>
+        <h4>What I found</h4>
+        <ul class="finds">
+          <li><b>From 66,700 variants to three signals.</b> I harmonized GRCh38 GWAS statistics, then fine-mapped 25 locus windows with SuSiE. The variants collapsed into three independent, high-confidence risk signals on chromosomes 17 and 19.</li>
+          <li><b>The signals act in different tissues.</b> Integrating GTEx multi-tissue QTLs, ENCODE regulatory elements and deep-learning variant scores showed a brain-driven signal at the MAPT/GRN locus and an immune and astrocyte-biased signal near APOE.</li>
+          <li><b>A resource for the next experiment.</b> The output is a prioritized variant-gene list built to guide CRISPR perturbations in targeted cell models.</li>
+        </ul>
+      </div>
+      <div class="side">
+        <div class="mock"><svg class="fig" viewBox="0 0 460 235" role="img" aria-label="Illustrative Manhattan-style plot with three highlighted risk signals near MAPT, GRN and APOE">
+<line x1="10" y1="176" x2="452" y2="176" class="ax"/><line x1="10" y1="20" x2="10" y2="176" class="ax"/>
+<line x1="10" y1="52" x2="452" y2="52" class="thr"/>
+<circle cx="11.6" cy="162.3" r="1.8" class="mh-g"/><circle cx="13.4" cy="156.7" r="1.8" class="mh-g"/><circle cx="16.8" cy="153.8" r="1.8" class="mh-g"/><circle cx="18.1" cy="157.3" r="1.8" class="mh-g"/><circle cx="20.4" cy="157.6" r="1.8" class="mh-g"/><circle cx="23.6" cy="159.4" r="1.8" class="mh-g"/><circle cx="25.9" cy="160.1" r="1.8" class="mh-g"/><circle cx="27.9" cy="166.4" r="1.8" class="mh-g"/><circle cx="31.1" cy="162.0" r="1.8" class="mh-g"/><circle cx="32.7" cy="151.6" r="1.8" class="mh-g"/><circle cx="35.6" cy="165.8" r="1.8" class="mh-g"/><circle cx="37.4" cy="162.5" r="1.8" class="mh-g"/><circle cx="39.6" cy="160.2" r="1.8" class="mh-g"/><circle cx="42.1" cy="142.7" r="1.8" class="mh-g"/><circle cx="44.0" cy="161.4" r="1.8" class="mh-g"/><circle cx="47.3" cy="163.4" r="1.8" class="mh-g"/><circle cx="49.3" cy="122.9" r="1.8" class="mh-g"/><circle cx="50.2" cy="160.7" r="1.8" class="mh-g"/><circle cx="54.1" cy="134.8" r="1.8" class="mh-g"/><circle cx="55.8" cy="165.6" r="1.8" class="mh-g"/><circle cx="57.7" cy="165.2" r="1.8" class="mh-g"/><circle cx="60.2" cy="155.5" r="1.8" class="mh-g"/><circle cx="61.6" cy="145.2" r="1.8" class="mh-g"/><circle cx="65.5" cy="162.9" r="1.8" class="mh-g"/><circle cx="66.8" cy="145.1" r="1.8" class="mh-g"/><circle cx="69.3" cy="155.7" r="1.8" class="mh-g"/><circle cx="71.6" cy="148.7" r="1.8" class="mh-g"/><circle cx="74.4" cy="159.2" r="1.8" class="mh-g"/><circle cx="77.2" cy="152.2" r="1.8" class="mh-g"/><circle cx="78.3" cy="138.5" r="1.8" class="mh-g"/><circle cx="81.7" cy="165.0" r="1.8" class="mh-g"/><circle cx="82.4" cy="164.4" r="1.8" class="mh-g"/><circle cx="85.0" cy="142.1" r="1.8" class="mh-g"/><circle cx="87.5" cy="157.1" r="1.8" class="mh-g"/><circle cx="89.9" cy="152.3" r="1.8" class="mh-g"/><circle cx="91.6" cy="138.3" r="1.8" class="mh-g"/><circle cx="94.2" cy="135.3" r="1.8" class="mh-g"/><circle cx="97.3" cy="136.0" r="1.8" class="mh-g"/><circle cx="98.5" cy="165.2" r="1.8" class="mh-g"/><circle cx="101.8" cy="161.2" r="1.8" class="mh-g"/><circle cx="104.0" cy="163.6" r="1.8" class="mh-g"/><circle cx="105.4" cy="150.1" r="1.8" class="mh-g"/><circle cx="108.5" cy="158.7" r="1.8" class="mh-g"/><circle cx="110.7" cy="143.3" r="1.8" class="mh-g"/><circle cx="113.4" cy="137.4" r="1.8" class="mh-g"/><circle cx="115.8" cy="122.3" r="1.8" class="mh-g"/><circle cx="117.3" cy="149.5" r="1.8" class="mh-g"/><circle cx="119.8" cy="157.5" r="1.8" class="mh-g"/><circle cx="121.3" cy="161.7" r="1.8" class="mh-g"/><circle cx="123.7" cy="157.7" r="1.8" class="mh-g"/><circle cx="125.7" cy="160.6" r="1.8" class="mh-g"/><circle cx="129.9" cy="158.4" r="1.8" class="mh-g"/><circle cx="132.1" cy="150.0" r="1.8" class="mh-g"/><circle cx="133.9" cy="159.8" r="1.8" class="mh-g"/><circle cx="135.9" cy="156.8" r="1.8" class="mh-g"/><circle cx="139.2" cy="147.5" r="1.8" class="mh-g"/><circle cx="140.1" cy="165.8" r="1.8" class="mh-g"/><circle cx="142.5" cy="161.3" r="1.8" class="mh-g"/><circle cx="145.5" cy="158.4" r="1.8" class="mh-g"/><circle cx="148.3" cy="150.3" r="1.8" class="mh-g"/><circle cx="150.1" cy="157.9" r="1.8" class="mh-g"/><circle cx="151.6" cy="119.9" r="1.8" class="mh-g"/><circle cx="154.7" cy="160.8" r="1.8" class="mh-g"/><circle cx="157.4" cy="157.7" r="1.8" class="mh-g"/><circle cx="158.9" cy="151.1" r="1.8" class="mh-g"/><circle cx="160.6" cy="157.3" r="1.8" class="mh-g"/><circle cx="164.1" cy="122.1" r="1.8" class="mh-g"/><circle cx="165.1" cy="150.5" r="1.8" class="mh-g"/><circle cx="167.1" cy="157.5" r="1.8" class="mh-g"/><circle cx="170.3" cy="158.7" r="1.8" class="mh-g"/><circle cx="173.5" cy="139.6" r="1.8" class="mh-g"/><circle cx="175.4" cy="155.5" r="1.8" class="mh-g"/><circle cx="177.0" cy="165.8" r="1.8" class="mh-g"/><circle cx="179.5" cy="164.5" r="1.8" class="mh-g"/><circle cx="182.1" cy="138.8" r="1.8" class="mh-g"/><circle cx="184.1" cy="138.6" r="1.8" class="mh-g"/><circle cx="186.7" cy="146.7" r="1.8" class="mh-g"/><circle cx="188.5" cy="124.0" r="1.8" class="mh-g"/><circle cx="190.9" cy="161.8" r="1.8" class="mh-g"/><circle cx="193.6" cy="157.4" r="1.8" class="mh-g"/><circle cx="196.5" cy="147.9" r="1.8" class="mh-g"/><circle cx="198.4" cy="158.3" r="1.8" class="mh-g"/><circle cx="199.5" cy="166.7" r="1.8" class="mh-g"/><circle cx="202.6" cy="139.6" r="1.8" class="mh-g"/><circle cx="204.1" cy="135.5" r="1.8" class="mh-g"/><circle cx="207.4" cy="165.1" r="1.8" class="mh-g"/><circle cx="209.4" cy="166.8" r="1.8" class="mh-g"/><circle cx="212.6" cy="147.3" r="1.8" class="mh-g"/><circle cx="214.4" cy="161.8" r="1.8" class="mh-g"/><circle cx="217.0" cy="166.7" r="1.8" class="mh-g"/><circle cx="218.0" cy="153.2" r="1.8" class="mh-g"/><circle cx="221.0" cy="160.5" r="1.8" class="mh-g"/><circle cx="223.8" cy="156.1" r="1.8" class="mh-g"/><circle cx="225.1" cy="143.1" r="1.8" class="mh-g"/><circle cx="228.3" cy="148.9" r="1.8" class="mh-g"/><circle cx="230.8" cy="155.9" r="1.8" class="mh-g"/><circle cx="231.6" cy="158.6" r="1.8" class="mh-g"/><circle cx="234.5" cy="159.7" r="1.8" class="mh-g"/><circle cx="237.4" cy="164.9" r="1.8" class="mh-g"/><circle cx="239.1" cy="146.7" r="1.8" class="mh-g"/><circle cx="240.6" cy="132.3" r="1.8" class="mh-g"/><circle cx="243.9" cy="156.4" r="1.8" class="mh-g"/><circle cx="245.2" cy="163.7" r="1.8" class="mh-g"/><circle cx="248.9" cy="148.1" r="1.8" class="mh-g"/><circle cx="249.7" cy="161.7" r="1.8" class="mh-g"/><circle cx="253.2" cy="144.5" r="1.8" class="mh-g"/><circle cx="254.6" cy="161.6" r="1.8" class="mh-g"/><circle cx="257.6" cy="146.8" r="1.8" class="mh-g"/><circle cx="259.3" cy="138.0" r="1.8" class="mh-g"/><circle cx="263.0" cy="155.9" r="1.8" class="mh-g"/><circle cx="265.2" cy="156.9" r="1.8" class="mh-g"/><circle cx="266.0" cy="162.3" r="1.8" class="mh-g"/><circle cx="268.6" cy="142.3" r="1.8" class="mh-g"/><circle cx="270.5" cy="140.1" r="1.8" class="mh-g"/><circle cx="272.8" cy="155.7" r="1.8" class="mh-g"/><circle cx="276.2" cy="165.3" r="1.8" class="mh-g"/><circle cx="279.0" cy="153.7" r="1.8" class="mh-g"/><circle cx="281.4" cy="137.8" r="1.8" class="mh-g"/><circle cx="282.1" cy="121.0" r="1.8" class="mh-g"/><circle cx="284.4" cy="135.1" r="1.8" class="mh-g"/><circle cx="287.2" cy="154.3" r="1.8" class="mh-g"/><circle cx="289.3" cy="137.8" r="1.8" class="mh-g"/><circle cx="291.6" cy="148.4" r="1.8" class="mh-g"/><circle cx="293.3" cy="160.8" r="1.8" class="mh-g"/><circle cx="296.1" cy="165.6" r="1.8" class="mh-g"/><circle cx="299.7" cy="155.3" r="1.8" class="mh-g"/><circle cx="300.3" cy="163.7" r="1.8" class="mh-g"/><circle cx="304.2" cy="163.8" r="1.8" class="mh-g"/><circle cx="305.0" cy="138.6" r="1.8" class="mh-g"/><circle cx="308.4" cy="162.1" r="1.8" class="mh-g"/><circle cx="310.4" cy="145.3" r="1.8" class="mh-g"/><circle cx="313.0" cy="163.7" r="1.8" class="mh-g"/><circle cx="315.5" cy="161.9" r="1.8" class="mh-g"/><circle cx="316.3" cy="159.4" r="1.8" class="mh-g"/><circle cx="320.1" cy="159.7" r="1.8" class="mh-g"/><circle cx="321.2" cy="156.6" r="1.8" class="mh-g"/><circle cx="324.0" cy="155.1" r="1.8" class="mh-g"/><circle cx="326.2" cy="159.5" r="1.8" class="mh-g"/><circle cx="327.8" cy="142.4" r="1.8" class="mh-g"/><circle cx="330.2" cy="163.9" r="1.8" class="mh-g"/><circle cx="332.6" cy="159.5" r="1.8" class="mh-g"/><circle cx="335.6" cy="163.5" r="1.8" class="mh-g"/><circle cx="337.9" cy="163.8" r="1.8" class="mh-g"/><circle cx="340.8" cy="166.6" r="1.8" class="mh-g"/><circle cx="341.5" cy="145.8" r="1.8" class="mh-g"/><circle cx="344.1" cy="153.1" r="1.8" class="mh-g"/><circle cx="346.9" cy="121.5" r="1.8" class="mh-g"/><circle cx="349.2" cy="145.9" r="1.8" class="mh-g"/><circle cx="352.4" cy="151.6" r="1.8" class="mh-g"/><circle cx="353.3" cy="162.9" r="1.8" class="mh-g"/><circle cx="356.9" cy="124.8" r="1.8" class="mh-g"/><circle cx="357.8" cy="155.2" r="1.8" class="mh-g"/><circle cx="361.5" cy="166.2" r="1.8" class="mh-g"/><circle cx="363.6" cy="161.8" r="1.8" class="mh-g"/><circle cx="364.5" cy="120.7" r="1.8" class="mh-g"/><circle cx="368.4" cy="116.0" r="1.8" class="mh-g"/><circle cx="370.2" cy="140.4" r="1.8" class="mh-g"/><circle cx="372.2" cy="163.8" r="1.8" class="mh-g"/><circle cx="373.6" cy="155.5" r="1.8" class="mh-g"/><circle cx="377.8" cy="151.2" r="1.8" class="mh-g"/><circle cx="378.2" cy="164.4" r="1.8" class="mh-g"/><circle cx="380.8" cy="162.4" r="1.8" class="mh-g"/><circle cx="383.7" cy="143.3" r="1.8" class="mh-g"/><circle cx="385.5" cy="165.9" r="1.8" class="mh-g"/><circle cx="389.0" cy="162.2" r="1.8" class="mh-g"/><circle cx="389.7" cy="163.4" r="1.8" class="mh-g"/><circle cx="393.2" cy="160.0" r="1.8" class="mh-g"/><circle cx="395.3" cy="159.1" r="1.8" class="mh-g"/><circle cx="397.9" cy="149.7" r="1.8" class="mh-g"/><circle cx="399.5" cy="155.4" r="1.8" class="mh-g"/><circle cx="402.6" cy="145.8" r="1.8" class="mh-g"/><circle cx="405.0" cy="118.9" r="1.8" class="mh-g"/><circle cx="406.9" cy="125.8" r="1.8" class="mh-g"/><circle cx="409.0" cy="140.9" r="1.8" class="mh-g"/><circle cx="411.4" cy="157.1" r="1.8" class="mh-g"/><circle cx="413.7" cy="126.4" r="1.8" class="mh-g"/><circle cx="416.3" cy="166.0" r="1.8" class="mh-g"/><circle cx="417.3" cy="138.0" r="1.8" class="mh-g"/><circle cx="419.7" cy="145.6" r="1.8" class="mh-g"/><circle cx="423.0" cy="131.9" r="1.8" class="mh-g"/><circle cx="424.5" cy="167.0" r="1.8" class="mh-g"/><circle cx="427.9" cy="117.4" r="1.8" class="mh-g"/><circle cx="430.4" cy="159.1" r="1.8" class="mh-g"/><circle cx="431.1" cy="133.9" r="1.8" class="mh-g"/><circle cx="434.9" cy="164.2" r="1.8" class="mh-g"/><circle cx="437.0" cy="158.1" r="1.8" class="mh-g"/><circle cx="439.8" cy="138.7" r="1.8" class="mh-g"/><circle cx="440.3" cy="140.7" r="1.8" class="mh-g"/><circle cx="442.5" cy="127.9" r="1.8" class="mh-g"/><circle cx="444.9" cy="163.0" r="1.8" class="mh-g"/><circle cx="301.8" cy="82.1" r="2.4" class="mh-p"/><circle cx="301.5" cy="118.3" r="2.4" class="mh-p"/><circle cx="299.8" cy="83.4" r="2.4" class="mh-p"/><circle cx="305.7" cy="138.8" r="2.4" class="mh-p"/><circle cx="296.6" cy="108.3" r="2.4" class="mh-p"/><circle cx="302.5" cy="113.8" r="2.4" class="mh-p"/><circle cx="299.6" cy="62.1" r="2.4" class="mh-p"/><circle cx="305.9" cy="126.8" r="2.4" class="mh-p"/><circle cx="297.7" cy="125.1" r="2.4" class="mh-p"/><circle cx="317.7" cy="100.4" r="2.4" class="mh-p"/><circle cx="312.9" cy="121.2" r="2.4" class="mh-p"/><circle cx="323.9" cy="114.0" r="2.4" class="mh-p"/><circle cx="316.6" cy="61.4" r="2.4" class="mh-p"/><circle cx="323.2" cy="137.5" r="2.4" class="mh-p"/><circle cx="313.1" cy="110.6" r="2.4" class="mh-p"/><circle cx="315.1" cy="111.7" r="2.4" class="mh-p"/><circle cx="319.2" cy="80.8" r="2.4" class="mh-p"/><circle cx="315.4" cy="125.1" r="2.4" class="mh-p"/><circle cx="418.4" cy="93.7" r="2.4" class="mh-p"/><circle cx="424.5" cy="121.3" r="2.4" class="mh-p"/><circle cx="415.9" cy="92.6" r="2.4" class="mh-p"/><circle cx="422.2" cy="104.1" r="2.4" class="mh-p"/><circle cx="422.7" cy="107.4" r="2.4" class="mh-p"/><circle cx="418.5" cy="119.4" r="2.4" class="mh-p"/><circle cx="418.0" cy="108.4" r="2.4" class="mh-p"/><circle cx="418.1" cy="102.9" r="2.4" class="mh-p"/><circle cx="425.3" cy="133.7" r="2.4" class="mh-p"/>
+<text x="296" y="48" class="lb">MAPT / GRN</text><text x="402" y="30" class="lb">APOE</text>
+<text x="10" y="196" class="sm">chr 1</text><text x="262" y="196" class="sm">chr 17</text><text x="396" y="196" class="sm">chr 19</text>
+<text x="10" y="222" class="cap2">Schematic illustration, not real data. Colored dots: fine-mapped signals.</text>
+</svg></div>
+        <div class="res" role="img" aria-label="Funnel from about 66,700 variants to 25 loci to 3 signals">
+          <h4>Narrowing the signal</h4>
+          <div class="row"><span>Variants</span><span class="bar"><b class="w100"></b></span><span class="v">~66,700</span></div>
+          <div class="row"><span>Loci</span><span class="bar"><b class="w40"></b></span><span class="v">25</span></div>
+          <div class="row"><span>Signals</span><span class="bar"><b class="w8"></b></span><span class="v">3</span></div>
+          <p class="note">Bars are schematic, not to scale.</p>
+        </div>
+        <h4>Methods</h4>
+        <ul class="chipset"><li>GWAS harmonization</li><li>SuSiE fine-mapping</li><li>GTEx QTL integration</li><li>ENCODE annotation</li><li>AlphaGenome scoring</li><li>Python</li><li>HPC and GPU</li></ul>
+        <h4>Paper</h4>
+        <ul class="papers">
+          <li><span class="st">ChemRxiv 2026</span>Tissue-stratified functional interpretation of frontotemporal dementia risk loci using AlphaGenome and GTEx molecular QTL integration <a class="lk" href="https://doi.org/10.26434/chemrxiv.15002630/v1" rel="noopener noreferrer">Link</a></li>
+        </ul>
+      </div>
+    </div>
+  </article>
+
+  <div class="before misc">
+    <h3>Other projects</h3>
+    <p class="mi">Smaller independent projects, in synthetic biology, cancer biology and science communication.</p>
+    <div class="minis">
+      <div class="mini"><span class="st">Synthetic biology</span><h4>Synthetic microbial consortia for waste valorization</h4><p>A sole-author review of how engineered microbial communities can turn waste streams into fuels and energy carriers. Under revision, posted on ChemRxiv. <a class="lk" href="https://doi.org/10.26434/chemrxiv.15001362/v1" rel="noopener noreferrer">Link</a></p></div>
+      <div class="mini"><span class="st">Bioenergy</span><h4>Hybrid lignocellulose pretreatment</h4><p>A critical review of hydrothermal, microwave-assisted and ball-milling strategies for biomass valorization. <em>Biodegradation</em> 2026. <a class="lk" href="https://doi.org/10.1007/s10532-026-10296-9" rel="noopener noreferrer">Link</a></p></div>
+      <div class="mini"><span class="st">Cancer biology</span><h4>Liquid biopsy biomarkers in oncology</h4><p>A Wiley book chapter on circulating tumor DNA, circulating tumor cells and extracellular vesicles. Submitted.</p></div>
+      <div class="mini"><span class="st">Cancer biology</span><h4>Extracellular ATP in cancer cells</h4><p>Co-authored study of two pathways: macropinocytic ATP internalization and purinergic signaling that drives senescence. <em>Eur J Cell Biol</em> 2026. <a class="lk" href="https://doi.org/10.1016/j.ejcb.2026.151583" rel="noopener noreferrer">Link</a></p></div>
+      <div class="mini"><span class="st">Science communication</span><h4>Bench to Bedside Notes</h4><p>A daily newsletter that explains new primary papers in plain language across biophysics, neuroscience, cell biology and synthetic biology. <a href="https://bench-to-bedside-notes.pages.dev/" rel="noopener noreferrer">Read it</a>.</p></div>
+      <div class="mini"><span class="st">Earlier work</span><h4>AMPK in endothelial cells; mTORC1 regulation</h4><p>Amarogentin (<a class="lk" href="https://doi.org/10.1016/j.bbagen.2019.05.008" rel="noopener noreferrer">link</a>) and PTP-PEST (<a class="lk" href="https://doi.org/10.1242/jcs.250274" rel="noopener noreferrer">link</a>) at IIT Madras (2017-2019), and KICSTOR and GATOR1 interactions in the Sabatini lab at MIT (2018).</p></div>
     </div>
   </div>
-</section>
 
-<section class="block" id="publications">
-  <div class="wrap">
-    <span class="label">Publications</span>
-    <h2>Papers and preprints</h2>
-    <div class="pubs">
-      <span class="tag">Placeholder</span>
-      <p>This section will list papers and preprints, newest first, with links to the article, PDF, and data. Entries can be pulled automatically from ORCID or Crossref so the list never goes stale.</p>
-      <p>Until then, the full list lives on Google Scholar.</p>
-      <div class="btns"><a class="btn" href="https://scholar.google.co.in/citations?user=HNjFNqgAAAAJ">Google Scholar profile</a></div>
-    </div>
-  </div>
-</section>
+</div></section>
 
-<section class="block" id="talks">
-  <div class="wrap">
-    <span class="label">Talks and policy</span>
-    <h2>Sharing the science beyond the lab</h2>
-    <ul class="items">
-      <li><span class="k">Policy</span><div><h3>Briefing at the Wisconsin State Capitol</h3><p>Invited to brief legislators and state senators on ongoing research and where the scientific community is heading.</p></div></li>
-      <li><span class="k">Invited talk</span><div><h3>Indian Institute of Science, Bangalore</h3><p>Seminar given at the invitation of Deepak Nair.</p></div></li>
-      <li><span class="k">Service</span><div><h3>Catalysts for Science Policy (CaSP)</h3><p>Student Leader for Engagement at UW-Madison.</p></div></li>
-      <li><span class="k">Society</span><div><h3>SfN Neuronline Community Leader</h3><p>One of 15 leaders in the 2026 cohort. Current Society for Neuroscience member.</p></div></li>
-      <li><span class="k">Judging</span><div><h3>iGEM judging committee</h3><p>Evaluated international synthetic biology team projects.</p></div></li>
+<section class="block alt" id="publications"><div class="wrap">
+  <h2>Publications</h2>
+  <div class="pubgroup">
+    <h3>Published</h3>
+    <ul class="pubs">
+      <li class="p1"><span class="yr">2026</span><span><b>Mehta N</b>, Larson DT, Wozney M, Subramani S, Mishra S, Kaur S, Jain A, Chapman ER. Alternative splicing of synaptotagmin 7 regulates oligomerization and short-term synaptic plasticity. <em>PNAS</em> 123(38), e2601714123. <a href="https://doi.org/10.1073/pnas.2601714123" rel="noopener noreferrer">doi</a><span class="tg">Project 1, 2</span></span></li>
+      <li class="p3"><span class="yr">2026</span><span><b>Mehta N</b>. Synergistic pretreatment: hybrid strategies for maximum lignocellulose valorization. <em>Biodegradation</em> 37(3), 74. <a href="https://doi.org/10.1007/s10532-026-10296-9" rel="noopener noreferrer">doi</a><span class="tg">Other projects</span></span></li>
+      <li class="p3"><span class="yr">2026</span><span>Stone N, Ward R, Bachmann L, Adhicary S, Nielsen CM, <b>Mehta N</b>, et al. Dual pathways of extracellular ATP action in cancer cells: macropinocytic ATP internalization and purinergic signaling-driven senescence. <em>Eur J Cell Biol</em> 105(4), 151583. <a href="https://doi.org/10.1016/j.ejcb.2026.151583" rel="noopener noreferrer">doi</a><span class="tg">Other projects</span></span></li>
+      <li class="p1"><span class="yr">2024</span><span><b>Mehta N</b>, Mondal S, Watson ET, Cui Q, Chapman ER. The juxtamembrane linker of synaptotagmin 1 regulates Ca<sup>2+</sup> binding via liquid-liquid phase separation. <em>Nat Commun</em> 15, 262. <a href="https://doi.org/10.1038/s41467-023-44414-5" rel="noopener noreferrer">doi</a><span class="tg">Project 1</span></span></li>
+      <li class="p2"><span class="yr">2023</span><span>Courtney KC, Mandal T, <b>Mehta N</b>, Wu L, Li Y, Das D, Cui Q, Chapman ER. Synaptotagmin-7 outperforms synaptotagmin-1 to promote the formation of large, stable fusion pores via robust membrane penetration. <em>Nat Commun</em> 14, 7761. <a href="https://doi.org/10.1038/s41467-023-42497-8" rel="noopener noreferrer">doi</a><span class="tg">Project 2</span></span></li>
+      <li><span class="yr">2021</span><span>Chandel S, Manikandan A, <b>Mehta N</b>, et al. The protein tyrosine phosphatase PTP-PEST mediates hypoxia-induced endothelial autophagy and angiogenesis via AMPK activation. <em>J Cell Sci</em> 134(1), jcs250274. <a href="https://doi.org/10.1242/jcs.250274" rel="noopener noreferrer">doi</a><span class="tg">Earlier work</span></span></li>
+      <li><span class="yr">2019</span><span>Potunuru UR, Priya KV, Varsha MKNS, <b>Mehta N</b>, et al. Amarogentin, a secoiridoid glycoside, activates AMP-activated protein kinase (AMPK) to exert beneficial vasculo-metabolic effects. <em>Biochim Biophys Acta Gen Subj</em> 1863(8), 1270-1282. <a href="https://doi.org/10.1016/j.bbagen.2019.05.008" rel="noopener noreferrer">doi</a><span class="tg">Earlier work</span></span></li>
     </ul>
   </div>
-</section>
-
-<section class="block" id="industry">
-  <div class="wrap">
-    <span class="label">Beyond the bench</span>
-    <h2>Science, with a business lens</h2>
-    <div class="cols">
-      <div>
-        <p>My PhD in biophysics included a minor in business studies. Alongside the research, I have worked with several firms evaluating business ideas, pitches, and venture funding, which gave me practice asking what a technology needs in order to become a product.</p>
-        <p>In 2026 my team reached the semifinals of the Midwest Healthcare Competition, placing in the top 10 of 35 teams.</p>
-      </div>
-      <div>
-        <p>Synthetic biology and microbiology have run through my career since iGEM. My current work in that area looks at synthetic microbial communities and their use in energy and waste applications.</p>
-        <p>I am open to conversations with biotech and healthcare teams working on neuroscience tools, imaging, and microbial systems.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="block" id="cv">
-  <div class="wrap">
-    <span class="label">CV</span>
-    <h2>Education and positions</h2>
-    <ul class="timeline">
-      <li><span class="y">2025 to now</span><div><strong>Postdoctoral researcher, Neuroscience</strong><span class="s">University of Wisconsin-Madison, Chapman Lab (HHMI)</span></div></li>
-      <li><span class="y">2019 to 2025</span><div><strong>PhD and MS, Biophysics</strong><span class="s">University of Wisconsin-Madison, with a minor in business studies</span></div></li>
-      <li><span class="y">2014 to 2019</span><div><strong>Integrated BS/MS, Biological Sciences</strong><span class="s">Indian Institute of Technology Madras</span></div></li>
+  <div class="pubgroup">
+    <h3>Preprints, submitted and under review</h3>
+    <ul class="pubs">
+      <li class="p1"><span class="yr">2026</span><span>Mishra S, <b>Mehta N</b>, Dominguez MJ, Beckett ER, Wozney M, Vukovic A, Sutton RB, Chapman ER. Functional mapping of synaptotagmin 1 Ca<sup>2+</sup> ligands that mediate excitation-secretion coupling in neurons. <em>bioRxiv</em>. <a href="https://doi.org/10.64898/2026.11.12.766256" rel="noopener noreferrer">doi</a><span class="tg">Project 1</span></span></li>
+      <li class="p3"><span class="yr">2026</span><span><b>Mehta N</b>. Tissue-stratified functional interpretation of frontotemporal dementia risk loci using AlphaGenome and GTEx molecular QTL integration. <em>ChemRxiv</em>. <a href="https://doi.org/10.26434/chemrxiv.15002630/v1" rel="noopener noreferrer">doi.org/10.26434/chemrxiv.15002630/v1</a><span class="tg">Project 3</span></span></li>
+      <li class="p3"><span class="yr">2026</span><span><b>Mehta N</b>. Liquid biopsy biomarkers in oncology: biology, technology, and clinical evidence for ctDNA, circulating tumor cells, and extracellular vesicles. Book chapter, Wiley (submitted).<span class="tg">Other projects</span></span></li>
+      <li class="p3"><span class="yr">2026</span><span><b>Mehta N</b>. Review on synthetic microbial consortia for waste valorization (under revision).<span class="tg">Other projects</span></span></li>
     </ul>
-    <div class="btns"><span class="tag">Placeholder</span><span class="hint">A downloadable CV (PDF) goes here.</span></div>
   </div>
-</section>
+  <div class="btns"><a class="btn" href="https://scholar.google.co.in/citations?user=HNjFNqgAAAAJ" rel="noopener noreferrer">Google Scholar profile</a></div>
+</div></section>
 
-<section class="block" id="contact">
-  <div class="wrap">
-    <span class="label">Contact</span>
-    <h2>Get in touch</h2>
-    <div class="cols">
-      <div class="contact">
-        <div><span class="k">Email</span><span id="email" data-u="nikunjrmehta" data-d="gmail.com">nikunjrmehta [at] gmail [dot] com</span></div>
-        <div><span class="k">LinkedIn</span><a href="https://www.linkedin.com/in/nikunjrmehta/">linkedin.com/in/nikunjrmehta</a></div>
-        <div><span class="k">Scholar</span><a href="https://scholar.google.co.in/citations?user=HNjFNqgAAAAJ">Google Scholar profile</a></div>
-        <div><span class="k">Lab</span><a href="https://chapman.neuro.wisc.edu/">chapman.neuro.wisc.edu</a></div>
-      </div>
-      <form class="form" id="contact-form" novalidate>
-        <h3>Send a message</h3>
-        <label for="cf-name">Name<input id="cf-name" name="name" type="text" autocomplete="name" required maxlength="120"></label>
-        <label for="cf-email">Your email<input id="cf-email" name="email" type="email" autocomplete="email" required maxlength="200"></label>
-        <label for="cf-msg">Message<textarea id="cf-msg" name="message" required maxlength="4000"></textarea></label>
-        <div class="hp" aria-hidden="true"><label for="cf-web">Leave this field empty<input id="cf-web" name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
-        <button class="btn" type="submit">Send</button>
-        <p class="status" id="form-status" role="status" aria-live="polite"></p>
-      </form>
+<section class="block" id="talks"><div class="wrap">
+  <h2>Talks and policy</h2>
+  <ul class="items">
+    <li><span class="k">Policy</span><div><h3><a href="https://staterelations.wisc.edu/uw-madison-day-at-the-capitol" rel="noopener noreferrer">UW Day at the Capitol</a>, Wisconsin State Capitol (2026)</h3><p>Invited poster on how brain cells communicate and what goes awry in neurological disease, and a briefing for legislators and state senators.</p></div></li>
+    <li><span class="k k2">Talks</span><div><h3>Invited and conference talks</h3><p><a href="https://www.sfn.org/meetings/neuroscience-2026/sessions-and-events" rel="noopener noreferrer">SfN 2026 nano-symposium and poster</a>. <a href="https://as.nyu.edu/departments/biology/events-news/events/2025/emerging-scholars-symposium-2025.html?challenge=d06e90d7-4d8f-4b88-9d8c-10b73beb60f1" rel="noopener noreferrer">NYU Emerging Scholars Symposium</a> (2025, invited). <a href="https://bri.ucla.edu/events/big10-neuroscience-seminar-series-nikunj-mehta-ph-d-and-wang-zheng-ph-d/" rel="noopener noreferrer">Big10 Neuroscience Seminar Series</a> (2025, invited). Indian Institute of Science, Bangalore (invited). Biophysics Colloquium, UW-Madison (2023, invited).</p></div></li>
+    <li><span class="k k2">Workshops</span><div><h3>Invited participant</h3><p><a href="https://www.igb.illinois.edu/corefacilities/regular/core-facilities-workshop" rel="noopener noreferrer">Midwest Advanced MINFLUX and Super Resolution Workshop, UIUC</a> (2025). <a href="https://www.cshl.edu/research/postdoctoral-research/#innovators-symposium-2025" rel="noopener noreferrer">Innovator's Symposium, Cold Spring Harbor Laboratory</a> (2025). <a href="https://www.niddk.nih.gov/research-funding/at-niddk/training-employment/graduate-phd-postdoctoral/biophysics-fellows-research-conference" rel="noopener noreferrer">Biophysics Fellows Research Conference at the NIH</a> (2027).</p></div></li>
+    <li><span class="k k3">Writing</span><div><h3>Bench to Bedside Notes</h3><p>A daily newsletter that explains recent primary research in plain language, with a Friday email digest. <a href="https://bench-to-bedside-notes.pages.dev/" rel="noopener noreferrer">bench-to-bedside-notes.pages.dev</a></p></div></li>
+    <li><span class="k k3">Service</span><div><h3>Catalysts for Science Policy</h3><p>Student Leader, Engagement. Lead for Science Day outreach to public, K-12 and undergraduate audiences (2022-2026).</p></div></li>
+    <li><span class="k k3">Judging</span><div><h3>iGEM Jamboree judge since 2023</h3><p>Also judge for the UW-Madison Undergraduate Symposium, the Graduate Women in Science Ruth Dickie Scholarship, and the Ohio State Science Day (2026).</p></div></li>
+    <li><span class="k k3">Society</span><div><h3>SfN Neuronline Community Leader (2027)</h3><p>One of 15 leaders. Member of the Society for Neuroscience, the Biophysical Society and the American Society for Neurochemistry.</p></div></li>
+  </ul>
+</div></section>
+
+<section class="block alt" id="industry"><div class="wrap">
+  <h2>Beyond the bench</h2>
+  <div class="two">
+    <div>
+      <p>My PhD in biophysics included a minor in business studies. Alongside the research, I have worked with several firms evaluating business ideas, pitches and venture funding, which gave me a habit of asking what a technology needs in order to become a product.</p>
+      <p>In 2026 my team reached the semifinals of the Midwest Healthcare Competition, placing in the top 10 of 35 teams.</p>
+    </div>
+    <div>
+      <p>Synthetic biology and microbiology have run through my career since iGEM at IIT Madras in 2016. My current work looks at microbial consortia for energy and waste.</p>
+      <p>I am open to conversations with biotech and healthcare teams working on neuroscience tools, imaging, and microbial systems.</p>
     </div>
   </div>
-</section>
+</div></section>
 
-<footer><div class="wrap">© 2026 Nikunj Mehta. Prototype: sections marked "Placeholder" need content.</div></footer>
+<section class="block" id="cv"><div class="wrap">
+  <h2>Education and positions</h2>
+  <ul class="timeline">
+    <li><span class="y">2025 to now</span><span class="mark"><img src="assets/img/uw.png" width="400" height="265" alt=""></span><div><strong>Postdoctoral scientist, Neuroscience</strong><span class="s">University of Wisconsin-Madison, Chapman Lab (HHMI)</span></div></li>
+    <li><span class="y">2019 to 2025</span><span class="mark"><img src="assets/img/uw.png" width="400" height="265" alt=""></span><div><strong>PhD and MS, Biophysics</strong><span class="s">University of Wisconsin-Madison, minor in business studies. Advisor: Edwin R. Chapman</span></div></li>
+    <li><span class="y">2014 to 2019</span><span class="mark"><img src="assets/img/iitm.png" width="332" height="332" alt=""></span><div><strong>Integrated BS and MS (Hons.), Biological Sciences</strong><span class="s">IIT Madras, Department of Biotechnology. Advisors: Madhulika Dixit and Narayan Manoj</span></div></li>
+  </ul>
+  <p class="cvh">Honors and funding</p>
+  <ul class="items">
+    <li><span class="k">2027 to 2028</span><div><img class="flogo" src="assets/img/aha.png" width="280" height="120" alt="American Heart Association logo"><h3>Postdoctoral Fellowship, American Heart Association</h3></div></li>
+    <li><span class="k">2026</span><div><img class="flogo" src="assets/img/wpp.png" width="500" height="124" alt="Wisconsin Partnership Program logo"><h3>Postdoctoral Grant, Wisconsin Partnership Program</h3></div></li>
+    <li><span class="k">2027</span><div><img class="flogo" src="assets/img/nih.png" width="637" height="400" alt="NIH logo"><h3>NIH Biophysics Fellow, BFRC-NIH</h3><p>One of 35 early-career biophysicists selected.</p></div></li>
+    <li><span class="k">2025</span><div><img class="flogo" src="assets/img/uw.png" width="400" height="265" alt="University of Wisconsin-Madison logo"><h3>WISL Award for Communicating PhD Research, UW-Madison</h3></div></li>
+    <li><span class="k">2017 to 2019</span><div><img class="flogo tall" src="assets/img/inspire.png" width="542" height="566" alt="INSPIRE logo"><h3>INSPIRE Scholarship, Government of India</h3><p>Top 1% of students in fundamental sciences. Also Khorana Scholar (2018) and IIT Madras Institute Merit Prize (2019).</p></div></li>
+  </ul>
+  <div class="btns"><a class="btn" href="assets/Nikunj_Mehta_CV.pdf" rel="noopener noreferrer">Download full CV (PDF)</a></div>
+</div></section>
 
+<section class="block alt" id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <div class="contact">
+    <div class="rows">
+      <div><span class="k">Email</span><span id="email" data-u="nikunjrmehta" data-d="gmail.com">nikunjrmehta [at] gmail [dot] com</span></div>
+      <div><span class="k">LinkedIn</span><a href="https://www.linkedin.com/in/nikunjrmehta/" rel="noopener noreferrer">linkedin.com/in/nikunjrmehta</a></div>
+      <div><span class="k">Scholar</span><a href="https://scholar.google.co.in/citations?user=HNjFNqgAAAAJ" rel="noopener noreferrer">Google Scholar profile</a></div>
+      <div><span class="k">Newsletter</span><a href="https://bench-to-bedside-notes.pages.dev/" rel="noopener noreferrer">Bench to Bedside Notes</a></div>
+      <div><span class="k">Lab</span><a href="https://chapman.neuro.wisc.edu/" rel="noopener noreferrer">chapman.neuro.wisc.edu</a></div>
+    </div>
+    <form class="form" id="contact-form" novalidate>
+      <h3>Send a message</h3>
+      <label>Name<input name="name" autocomplete="name" required></label>
+      <label>Your email<input name="email" type="email" autocomplete="email" required></label>
+      <label>Message<textarea name="message" required></textarea></label>
+      <div class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+      <button class="btn" type="submit">Send</button>
+      <div class="status" id="form-status" role="status"></div>
+    </form>
+  </div>
+</div></section>
+
+<footer><div class="wrap">&copy; 2026 Nikunj Mehta<span class="addr">This site uses Google Analytics to count visits. No personal details are collected beyond what the service records by default.</span></div></footer>
+
+<script src="assets/analytics.js"></script>
 <script src="assets/site.js"></script>
 </body>
 </html>
